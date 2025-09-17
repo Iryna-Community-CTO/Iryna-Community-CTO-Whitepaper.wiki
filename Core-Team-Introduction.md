@@ -1,4 +1,11 @@
-As we continue building the future of $IRYNA, we want to take a moment to share more about what we would focus on as an individual that's part of a collective team, our story & background what we plan to contribute to the community, what we plan to contribute to the table: 
+# Justice for Iryna – Core Team 🕊️
+
+The Justice for Iryna core team was built on a shared-mutual determination to honor Iryna’s memory and transform it into a movement for transparency, accountability, and positive change within the crypto space.  
+
+Each of us comes from different professional and personal backgrounds, yet we were brought together by the same vision: to build a project rooted in integrity, trust, and community. From the very beginning, our focus has been on creating a solid and transparent foundation for $IRYNA - where every contribution matters and every voice is valued. 
+
+Here, we share our stories, our experiences, and the unique ways we plan to contribute to the growth of the project and the strength of the community. Together, as individuals forming one collective team, we are committed to turning this vision into reality.  
+ 
 
 # Justice for Iryna – Core Team 🕊️
 
