@@ -37,7 +37,7 @@ I’m someone who seeks to improve my family’s life with the opportunities tha
 
 I joined the Justice for Iryna project because the situation struck me deeply, and because I believe that by honoring Iryna’s memory, we can create something that makes a real difference in the world.
 
-My background comes from both professional and academic paths, having worked in administrative roles while pursuing studies in management and law. Along the way, I developed a strong interest in community-focused initiatives, communication, and organization. On Crypto Twitter, I witnessed countless projects fade while only a few managed to survive — experiences that shaped my understanding of resilience, transparency, and the importance of strong communities.
+My background comes from both professional and academic paths, having worked in administrative roles while pursuing studies in management and law. Along the way, I developed a strong interest in community-focused initiatives, communication, and organization. On Crypto Twitter, I witnessed countless projects fade while only a few managed to survive - experiences that shaped my understanding of resilience, transparency, and the importance of strong communities.
 
 Within JFI 🕊️, my focus will be on keeping the community active, engaged, and supported. I will dedicate myself to answering questions, assisting members, and ensuring discussions remain respectful, transparent, and welcoming across platforms like X and Telegram. If issues arise, I’ll make sure they are addressed quickly - either by handling them directly or connecting with the right teammate - so the community always feels heard and taken care of.
 
