@@ -30,7 +30,7 @@ With my background in education and a family foundation in finance, I can help s
 
 ---
 
-## Luan Miguel – Community Engagement & Support JFI 🕊️  
+## Luan Miguel – Community Manager & Support JFI 🕊️  
 🔗 [https://x.com/miguelfaria109](https://x.com/miguelfaria109)
 
 I’m someone who seeks to improve my family’s life with the opportunities that life and God place in my path.
