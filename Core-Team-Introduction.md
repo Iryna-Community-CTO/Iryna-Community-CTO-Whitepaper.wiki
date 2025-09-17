@@ -1,10 +1,11 @@
 # Justice for Iryna – Core Team 🕊️
 
-The Justice for Iryna core team was built on a shared-mutual determination to honor Iryna’s memory and transform it into a movement for transparency, accountability, and positive change within the crypto space.  
+As a core team, we are internally doxxed to one another, building on a foundation of trust, accountability, and transparency from the very start. The Justice for Iryna core team was built on a shared determination to honor Iryna’s memory and transform it into a movement for transparency, accountability, and positive change within the crypto space.  
 
-Each of us comes from different professional and personal backgrounds, yet we were brought together by the same vision: to build a project rooted in integrity, trust, and community. From the very beginning, our focus has been on creating a solid and transparent foundation for $IRYNA - where every contribution matters and every voice is valued. 
+Each of us comes from different professional and personal backgrounds, yet we were brought together by the same vision: to build a project rooted in integrity, trust, and community. From the very beginning, our focus has been on creating a solid and transparent foundation for $IRYNA — where every contribution matters and every voice is valued.  
 
 Here, we share our stories, our experiences, and the unique ways we plan to contribute to the growth of the project and the strength of the community. Together, as individuals forming one collective team, we are committed to turning this vision into reality.  
+
 
 ---
 
