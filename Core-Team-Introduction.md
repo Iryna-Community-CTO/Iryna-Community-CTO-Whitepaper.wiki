@@ -1,5 +1,3 @@
-Welcome to the Iryna-Community-CTO-Whitepaper wiki!
-
 As we continue building the future of $IRYNA, we want to take a moment to share more about what we would focus on as an individual that's part of a collective team, our story & background what we plan to contribute to the community, what we plan to contribute to the table: 
 
 # Justice for Iryna – Core Team 🕊️
