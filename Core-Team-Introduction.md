@@ -24,7 +24,7 @@ My focus will be on building a transparent and accountable structure for $IRYNA.
 
 I will ensure that all funds are carefully documented and shared with the community through regular reports, so everyone knows exactly where resources are being directed. I will continue developing and refining the whitepaper and roadmap - with the community & core team’s occasional feedback - to give our holders and supporters a clear vision of where $IRYNA is headed, while also making information accessible on platforms like GitHub and pinned updates. 
 
-With my background in education and a family foundation in finance, I can help simplify complex ideas for newcomers and contribute to building a sustainable structure for fund usage. I will actively support Tsubasa in executing his strategic plans, while also taking initiative - but not limiting to - on technical & structural contributions and operational tasks such as community engagement, to ensure that his, the community, the core team's ideas would turn into action. I'll be like the hands of our leader.
+With my background in education and a family foundation in finance, I can help simplify complex ideas for newcomers and contribute to building a sustainable structure for fund usage. I will actively support Tsubasa in executing his strategic plans, while also taking initiative - but not limiting to - on technical & structural contributions and operational tasks such as community engagement, to ensure that his, the community, the core team's ideas would turn into action. I'll be like the hands of our community.
 
 ---
 
